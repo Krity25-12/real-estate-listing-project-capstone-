@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HomeFinder - Real Estate Listing Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <a class="skip" href="#main">Skip to main content</a>
+ 
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="brand">&#127968; HomeFinder</div>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#listings">Listings</a></li>
+        <li><a href="#agents">Agents</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+ 
+  <main id="main">
+ 
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Find Your Dream Home</h1>
+      <p>Browse apartments, villas and houses in the best locations.</p>
+      <a class="btn" href="#listings">View Properties</a>
+    </section>
+ 
+    <!-- LISTINGS: FILTERS + GRID -->
+    <section id="listings" class="listings">
+      <h2>Featured Properties</h2>
+ 
+      <div class="layout">
+        <aside class="filters" aria-label="Property filters">
+          <h3>Filters</h3>
+ 
+          <label for="type">Property type</label>
+          <select id="type">
+            <option value="all">All</option>
+            <option value="apartment">Apartment</option>
+            <option value="villa">Villa</option>
+            <option value="house">House</option>
+          </select>
+ 
+          <label for="price">Max price: <span id="priceValue">$900,000</span></label>
+          <input type="range" id="price" min="100000" max="900000" step="50000" value="900000">
+ 
+          <label for="beds">Bedrooms</label>
+          <select id="beds">
+            <option value="0">Any</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+          </select>
+        </aside>
+ 
+        <div>
+          <p id="count" class="count"></p>
+          <div class="grid" id="grid">
+ 
+            <article class="card" data-type="apartment" data-price="250000" data-beds="2">
+              <div class="img img1">&#127970;</div>
+              <div class="info">
+                <h3>Modern City Apartment</h3>
+                <p class="price">$250,000</p>
+                <ul><li>2 Beds</li><li>2 Baths</li><li>900 sqft</li></ul>
+              </div>
+            </article>
+ 
+            <article class="card" data-type="villa" data-price="850000" data-beds="5">
+              <div class="img img2">&#127969;</div>
+              <div class="info">
+                <h3>Luxury Garden Villa</h3>
+                <p class="price">$850,000</p>
+                <ul><li>5 Beds</li><li>4 Baths</li><li>3200 sqft</li></ul>
+              </div>
+            </article>
+ 
+            <article class="card" data-type="house" data-price="420000" data-beds="3">
+              <div class="img img3">&#127968;</div>
+              <div class="info">
+                <h3>Family Suburban House</h3>
+                <p class="price">$420,000</p>
+                <ul><li>3 Beds</li><li>2 Baths</li><li>1800 sqft</li></ul>
+              </div>
+            </article>
+ 
+            <article class="card" data-type="apartment" data-price="180000" data-beds="1">
+              <div class="img img4">&#127961;</div>
+              <div class="info">
+                <h3>Cozy Studio Flat</h3>
+                <p class="price">$180,000</p>
+                <ul><li>1 Bed</li><li>1 Bath</li><li>500 sqft</li></ul>
+              </div>
+            </article>
+ 
+            <article class="card" data-type="house" data-price="560000" data-beds="4">
+              <div class="img img5">&#127960;</div>
+              <div class="info">
+                <h3>Lake View House</h3>
+                <p class="price">$560,000</p>
+                <ul><li>4 Beds</li><li>3 Baths</li><li>2400 sqft</li></ul>
+              </div>
+            </article>
+ 
+            <article class="card" data-type="villa" data-price="720000" data-beds="4">
+              <div class="img img6">&#127974;</div>
+              <div class="info">
+                <h3>Beachside Villa</h3>
+                <p class="price">$720,000</p>
+                <ul><li>4 Beds</li><li>3 Baths</li><li>2800 sqft</li></ul>
+              </div>
+            </article>
+ 
+          </div>
+        </div>
+      </div>
+    </section>
+ 
+    <!-- AGENTS -->
+    <section id="agents" class="agents">
+      <h2>Meet Our Agents</h2>
+      <div class="grid">
+        <article class="agent">
+          <div class="avatar">AS</div>
+          <h3>Aman Sharma</h3>
+          <p>Senior Agent</p>
+          <p>aman@homefinder.com</p>
+        </article>
+        <article class="agent">
+          <div class="avatar">PK</div>
+          <h3>Priya Kapoor</h3>
+          <p>Luxury Homes</p>
+          <p>priya@homefinder.com</p>
+        </article>
+        <article class="agent">
+          <div class="avatar">RV</div>
+          <h3>Rahul Verma</h3>
+          <p>Apartments Expert</p>
+          <p>rahul@homefinder.com</p>
+        </article>
+      </div>
+    </section>
+ 
+    <!-- CONTACT FORM -->
+    <section id="contact" class="contact">
+      <h2>Send an Inquiry</h2>
+      <form id="inquiryForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" required>
+ 
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+ 
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="I am interested in..." required></textarea>
+ 
+        <button type="submit" class="btn">Send Inquiry</button>
+        <p id="formMsg" role="status"></p>
+      </form>
+    </section>
+ 
+  </main>
+ 
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>&copy; 2026 HomeFinder. All rights reserved.</p>
+    <p>Phone: +91 98765 43210 | info@homefinder.com</p>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
